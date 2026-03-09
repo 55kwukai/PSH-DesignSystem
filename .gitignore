@@ -1,0 +1,25 @@
+## Visual Studio 编译产物
+[Bb]in/
+[Oo]bj/
+.vs/
+*.suo
+*.sln.docstates
+
+## 用户个人文件
+*.user
+*.userosscache
+
+## NuGet 依赖
+packages/
+
+## CAD 产生的临时文件
+*.dwg
+*.DWG
+*.bak
+*.dwl
+*.dwl2
+*.log
+
+## 系统杂项
+.DS_Store
+.claude/

@@ -1,0 +1,355 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F67EB041-FA55-4F5D-8EB9-04B59256051B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>XzPsh</RootNamespace>
+    <AssemblyName>XzPsh</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <LangVersion>latest</LangVersion>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>E:\IE下载\AlgorithmLibrary\Json130r3\Bin\net45\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices.AccountManagement" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO, Version=2.6.10.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.1.1.10\lib\net40\System.IO.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http, Version=2.2.29.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Net.Http.2.2.29\lib\net40\System.Net.Http.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http.Extensions, Version=2.2.29.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Net.Http.2.2.29\lib\net40\System.Net.Http.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http.Primitives, Version=2.2.29.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Net.Http.2.2.29\lib\net40\System.Net.Http.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest, Version=2.2.29.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Net.Http.2.2.29\lib\net40\System.Net.Http.WebRequest.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime, Version=2.6.10.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.1.1.10\lib\net40\System.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks, Version=2.6.10.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.1.1.10\lib\net40\System.Threading.Tasks.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="ZwDatabaseMgd">
+      <HintPath>E:\ZWSoft\ZWCAD 2020\zw cad2020\ZWCAD Mechanical 2020 CHS\ZwDatabaseMgd.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="ZwManaged">
+      <HintPath>E:\ZWSoft\ZWCAD 2020\zw cad2020\ZWCAD Mechanical 2020 CHS\ZwManaged.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Application\Commands.cs" />
+    <Compile Include="Application\PlugInApp.cs" />
+    <Compile Include="Cad\CadEnv.cs" />
+    <Compile Include="Cad\ClipWnd.cs" />
+    <Compile Include="Cad\DatabaseOp.cs" />
+    <Compile Include="Cad\Draw.cs" />
+    <Compile Include="Cad\EntityMaker.cs" />
+    <Compile Include="Cad\EntityOp.cs" />
+    <Compile Include="Cad\FindAdsRegion.cs" />
+    <Compile Include="Cad\FormMenu.cs" />
+    <Compile Include="Cad\LayerEnum.cs" />
+    <Compile Include="Cad\LayerOp.cs" />
+    <Compile Include="Cad\LineJig.cs" />
+    <Compile Include="Cad\MenuMaker.cs" />
+    <Compile Include="Cad\RectJig.cs" />
+    <Compile Include="Cad\SelectObject.cs" />
+    <Compile Include="Core\Cell.cs" />
+    <Compile Include="Core\CodeComparer.cs" />
+    <Compile Include="Core\Column.cs" />
+    <Compile Include="Core\DataBag.cs" />
+    <Compile Include="Core\EquipComparer.cs" />
+    <Compile Include="Core\EquipEnum.cs" />
+    <Compile Include="Core\EquipOp.cs" />
+    <Compile Include="Core\EquipParam.cs" />
+    <Compile Include="Core\OutdoorPsh.cs" />
+    <Compile Include="Core\Setting.cs" />
+    <Compile Include="Geometry\AreaOp.cs" />
+    <Compile Include="Geometry\BoundingBox.cs" />
+    <Compile Include="Geometry\clipper.cs" />
+    <Compile Include="Geometry\ClipperAdaptor.cs" />
+    <Compile Include="Geometry\Converter.cs" />
+    <Compile Include="Geometry\GeomAlgo.cs" />
+    <Compile Include="Geometry\GeomBase.cs" />
+    <Compile Include="Geometry\SPolyline.cs" />
+    <Compile Include="Geometry\Utility.cs" />
+    <Compile Include="Services\CsvStreamReader.cs" />
+    <Compile Include="Services\ExcelHelper.cs" />
+    <Compile Include="Services\Statistics.cs" />
+    <Compile Include="UI\Forms\AddEquip.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\AddEquip.Designer.cs">
+      <DependentUpon>AddEquip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\AutoConnect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\AutoConnect.Designer.cs">
+      <DependentUpon>AutoConnect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\ChoseForm1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\ChoseForm1.Designer.cs">
+      <DependentUpon>ChoseForm1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\ChoseForm2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\ChoseForm2.Designer.cs">
+      <DependentUpon>ChoseForm2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\ChoseForm3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\ChoseForm3.Designer.cs">
+      <DependentUpon>ChoseForm3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\ConnectMode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\ConnectMode.Designer.cs">
+      <DependentUpon>ConnectMode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\IndoorChooseEp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\IndoorChooseEp.Designer.cs">
+      <DependentUpon>IndoorChooseEp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\ModelSelection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\ModelSelection.Designer.cs">
+      <DependentUpon>ModelSelection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\ModifyParam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\ModifyParam.Designer.cs">
+      <DependentUpon>ModifyParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\OutDoor1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\OutDoor1.Designer.cs">
+      <DependentUpon>OutDoor1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\Outdoor2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\Outdoor2.Designer.cs">
+      <DependentUpon>Outdoor2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\Outdoor3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\Outdoor3.Designer.cs">
+      <DependentUpon>Outdoor3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\Outdoor4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\Outdoor4.Designer.cs">
+      <DependentUpon>Outdoor4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\Outdoor5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\Outdoor5.Designer.cs">
+      <DependentUpon>Outdoor5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\ParamCorrect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\ParamCorrect.Designer.cs">
+      <DependentUpon>ParamCorrect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\ReplaceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\ReplaceForm.Designer.cs">
+      <DependentUpon>ReplaceForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\ReplaceForm2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\ReplaceForm2.Designer.cs">
+      <DependentUpon>ReplaceForm2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\ReplaceForm3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\ReplaceForm3.Designer.cs">
+      <DependentUpon>ReplaceForm3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\SetEquip.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\SetEquip.Designer.cs">
+      <DependentUpon>SetEquip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Forms\VerifyDomain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Forms\VerifyDomain.Designer.cs">
+      <DependentUpon>VerifyDomain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="UI\Forms\AddEquip.resx">
+      <DependentUpon>AddEquip.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\AutoConnect.resx">
+      <DependentUpon>AutoConnect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\ChoseForm1.resx">
+      <DependentUpon>ChoseForm1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\ChoseForm2.resx">
+      <DependentUpon>ChoseForm2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\ChoseForm3.resx">
+      <DependentUpon>ChoseForm3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\ConnectMode.resx">
+      <DependentUpon>ConnectMode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\IndoorChooseEp.resx">
+      <DependentUpon>IndoorChooseEp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\ModelSelection.resx">
+      <DependentUpon>ModelSelection.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\ModifyParam.resx">
+      <DependentUpon>ModifyParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\OutDoor1.resx">
+      <DependentUpon>OutDoor1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\Outdoor2.resx">
+      <DependentUpon>Outdoor2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\Outdoor3.resx">
+      <DependentUpon>Outdoor3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\Outdoor4.resx">
+      <DependentUpon>Outdoor4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\Outdoor5.resx">
+      <DependentUpon>Outdoor5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\ParamCorrect.resx">
+      <DependentUpon>ParamCorrect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\ReplaceForm.resx">
+      <DependentUpon>ReplaceForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\ReplaceForm2.resx">
+      <DependentUpon>ReplaceForm2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\ReplaceForm3.resx">
+      <DependentUpon>ReplaceForm3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\SetEquip.resx">
+      <DependentUpon>SetEquip.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Forms\VerifyDomain.resx">
+      <DependentUpon>VerifyDomain.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>9</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="UI\Forms\EquipSelect.resx" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets" Condition="Exists('packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets')" />
+  <Target Name="EnsureBclBuildImported" BeforeTargets="BeforeBuild" Condition="'$(BclBuildImported)' == ''">
+    <Error Condition="!Exists('packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets')" Text="This project references NuGet package(s) that are missing on this computer. Enable NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=317567." HelpKeyword="BCLBUILD2001" />
+    <Error Condition="Exists('packages\Microsoft.Bcl.Build.1.0.14\tools\Microsoft.Bcl.Build.targets')" Text="The build restored NuGet packages. Build the project again to include these packages in the build. For more information, see http://go.microsoft.com/fwlink/?LinkID=317568." HelpKeyword="BCLBUILD2002" />
+  </Target>
+</Project>
